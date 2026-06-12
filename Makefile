@@ -1,6 +1,6 @@
 #Dockerfile vars
 #vars
-TAG=v3.1.7
+TAG=v3.2.2
 UPDATE=
 BRANCH=${TAG}${UPDATE}
 IMAGENAME=docker-airflow
